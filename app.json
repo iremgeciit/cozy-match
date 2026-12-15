@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Cozy Match",
+    "slug": "cozy-match-irem",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.irem.cozymatch",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ]
+    },
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "66d73e03-7ddb-475f-81df-3bad6de79740"
+      }
+    },
+    "owner": "iremgeciit"
+  }
+}
